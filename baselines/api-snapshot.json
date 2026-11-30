@@ -1,6 +1,6 @@
 {
   "_bootstrap": false,
-  "last_checked": "2026-11-29T00:00:00Z",
+  "last_checked": "2026-11-30T00:00:00Z",
   "known_announcements": [
     {
       "url": "https://line-works.com/notice/153784/",
@@ -151,6 +151,18 @@
       "title": "[중요] 네이버웍스 API 1.0 종료 최종 안내 (notice/88927)",
       "date": "2023-01-01",
       "summary": "NAVER WORKS API 1.0 final end-of-service notice. API 1.0 shutdown has already completed. naverworks-cli uses API v2.0 and is not affected. Added to baseline to suppress future false positives."
+    },
+    {
+      "url": "https://naver.worksmobile.com/notice/54601/",
+      "title": "네이버웍스 API 1.0 종료 사전 안내 (notice/54601)",
+      "date": "2022-01-01",
+      "summary": "Pre-announcement notice for NAVER WORKS API 1.0 shutdown (notice number 54601, pre-2023). API 1.0 shutdown has already completed (September 2024). Not relevant to naverworks-cli (uses API v2.0). Added to baseline to suppress future false positives."
+    },
+    {
+      "url": "https://naver.worksmobile.com/notice/48341/",
+      "title": "[중요] 네이버웍스 API 1.0 종료 안내 (notice/48341)",
+      "date": "2022-01-01",
+      "summary": "NAVER WORKS API 1.0 end-of-service notice (notice number 48341, pre-2023). API 1.0 shutdown has already completed (September 2024). Not relevant to naverworks-cli (uses API v2.0). Added to baseline to suppress future false positives."
     }
   ]
 }

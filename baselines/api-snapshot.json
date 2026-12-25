@@ -1,6 +1,6 @@
 {
   "_bootstrap": false,
-  "last_checked": "2026-12-22T00:00:00Z",
+  "last_checked": "2026-12-25T00:00:00Z",
   "known_announcements": [
     {
       "url": "https://line-works.com/notice/153784/",
@@ -163,6 +163,54 @@
       "title": "[중요] 네이버웍스 API 1.0 종료 안내 (notice/48341)",
       "date": "2022-01-01",
       "summary": "NAVER WORKS API 1.0 end-of-service notice (notice number 48341, pre-2023). API 1.0 shutdown has already completed (September 2024). Not relevant to naverworks-cli (uses API v2.0). Added to baseline to suppress future false positives."
+    },
+    {
+      "url": "https://line-works.com/notice/155732/",
+      "title": "LINE WORKSプラットフォーム利用規約改定のお知らせ(7月23日)",
+      "date": "2026-07-23",
+      "summary": "Platform terms of service revision. Not an API change."
+    },
+    {
+      "url": "https://line-works.com/tw/release-notes/20260723/",
+      "title": "LINE WORKS Taiwan release notes 2026-07-23",
+      "date": "2026-07-23",
+      "summary": "Client release v4.6.1. Assessed as non-API product update."
+    },
+    {
+      "url": "https://line-works.com/tw/release-notes/20261015/",
+      "title": "LINE WORKS Taiwan release notes 2026-10-15",
+      "date": "2026-10-15",
+      "summary": "Client release v4.6.9. Assessed as non-API product update."
+    },
+    {
+      "url": "https://line-works.com/notice/126459/",
+      "title": "一部機能の提供終了およびシステム要件変更等のお知らせ",
+      "date": "unknown",
+      "summary": "Older general feature-end/system requirement notice; no API changes identified. Added to suppress false positives."
+    },
+    {
+      "url": "https://line-works.com/notice/120663/",
+      "title": "一部機能の提供終了およびシステム要件変更等のお知らせ",
+      "date": "unknown",
+      "summary": "Older general feature-end/system requirement notice; no API changes identified. Added to suppress false positives."
+    },
+    {
+      "url": "https://line-works.com/notice/135186/",
+      "title": "一部機能の提供終了およびシステム要件変更等のお知らせ",
+      "date": "unknown",
+      "summary": "Older general feature-end/system requirement notice; no API changes identified. Added to suppress false positives."
+    },
+    {
+      "url": "https://line-works.com/notice/148958/",
+      "title": "一部機能の提供終了およびシステム要件変更等のお知らせ",
+      "date": "unknown",
+      "summary": "Older general feature-end/system requirement notice; no API changes identified. Added to suppress false positives."
+    },
+    {
+      "url": "https://line-works.com/notice/131710/",
+      "title": "一部機能の提供終了およびシステム要件変更等のお知らせ",
+      "date": "unknown",
+      "summary": "Older general feature-end/system requirement notice; no API changes identified. Added to suppress false positives."
     }
   ]
 }

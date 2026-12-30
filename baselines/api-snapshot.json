@@ -1,6 +1,6 @@
 {
   "_bootstrap": false,
-  "last_checked": "2026-12-29T00:00:00Z",
+  "last_checked": "2026-12-30T00:00:00Z",
   "known_announcements": [
     {
       "url": "https://line-works.com/notice/153784/",
@@ -211,6 +211,30 @@
       "title": "一部機能の提供終了およびシステム要件変更等のお知らせ",
       "date": "unknown",
       "summary": "Older general feature-end/system requirement notice; no API changes identified. Added to suppress false positives."
+    },
+    {
+      "url": "https://line-works.com/notice/138953/",
+      "title": "LINE WORKSプラットフォーム利用規約改定のお知らせ(1月22日)",
+      "date": "2026-01-22",
+      "summary": "Platform terms revision. Not an API change."
+    },
+    {
+      "url": "https://line-works.com/notice/177702/",
+      "title": "LINE WORKS AiNoteサービス利用規約改定のお知らせ(12月16日)",
+      "date": "2026-12-16",
+      "summary": "AiNote terms of service revision. Not an API change."
+    },
+    {
+      "url": "https://line-works.com/tw/release-notes/20261203/",
+      "title": "LINE WORKS Taiwan release notes 2026-12-03",
+      "date": "2026-12-03",
+      "summary": "Client release with bug fixes/performance work; no API changes identified."
+    },
+    {
+      "url": "https://line-works.com/tw/release-notes/lineworks-20260122/",
+      "title": "LINE WORKS Taiwan release notes 2026-01-22",
+      "date": "2026-01-22",
+      "summary": "Delegated API label in Developer Console UI; covered by January 2026 developer console entry. Non-breaking."
     }
   ]
 }

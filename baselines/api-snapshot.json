@@ -1,6 +1,6 @@
 {
   "_bootstrap": false,
-  "last_checked": "2027-01-01T00:00:00Z",
+  "last_checked": "2027-01-02T00:00:00Z",
   "known_announcements": [
     {
       "url": "https://line-works.com/notice/153784/",
@@ -235,6 +235,18 @@
       "title": "LINE WORKS Taiwan release notes 2026-01-22",
       "date": "2026-01-22",
       "summary": "Delegated API label in Developer Console UI; covered by January 2026 developer console entry. Non-breaking."
+    },
+    {
+      "url": "https://line-works.com/line-works/blog/2026_line-works-updates-headline",
+      "title": "2026年版 LINE WORKS注目アップデートまとめ",
+      "date": "2026-12-31",
+      "summary": "Year-end roundup of user-facing features (scheduling app, people-picker). Non-API."
+    },
+    {
+      "url": "https://api-gov.ncloud-docs.com/docs/naverworks-overview",
+      "title": "NAVER WORKS 개요 (NAVER Cloud API-gov docs)",
+      "date": "unknown",
+      "summary": "Evergreen overview documentation; not a time-bound API announcement."
     }
   ]
 }
